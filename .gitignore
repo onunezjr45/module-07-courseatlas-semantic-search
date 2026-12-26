@@ -1,0 +1,7 @@
+chroma_data/
+__pycache__/
+*.pyc
+.venv/
+.env
+.streamlit/secrets.toml
+*.zip

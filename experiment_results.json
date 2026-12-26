@@ -1,0 +1,604 @@
+{
+  "model": "all-MiniLM-L6-v2",
+  "top_k": 3,
+  "runs": [
+    {
+      "size": 200,
+      "overlap": 50,
+      "chunks": 150,
+      "queries": [
+        {
+          "query": "How can a backend reject requests with incorrect field types?",
+          "precision": 0.0,
+          "chunk_recall": 0.0,
+          "evidence_recall": 0.0,
+          "evidence_f1": 0,
+          "gold_chunk_count": 2,
+          "index_evidence_coverage": 1.0,
+          "missed_evidence": [
+            "Pydantic models validate incoming request fields and enforce expected data types.",
+            "A 422 response from FastAPI can describe validation problems with submitted data."
+          ],
+          "results": [
+            {
+              "id": "48012450c35847f99a57b7cac50fe334ff77f913d1deaca967b8cf971d6e4062",
+              "text": "d enforce expected data types. If an endpoint requires a title field, a client must send data that satisfies the defined schema. Validation failures can be represented as HTTP 422 responses. Clearly d",
+              "metadata": {
+                "start": 450,
+                "chunk_index": 4,
+                "source": "05_fastapi_and_authentication.md",
+                "end": 650
+              },
+              "similarity": 0.48099589347839355,
+              "distance": 1.038008213043213,
+              "relevant": false,
+              "evidence_ids": []
+            },
+            {
+              "id": "c5e328534623ed1895ec0dd5b4f374cd4d3fad6b9ea4179334755849328768d2",
+              "text": "an be represented as HTTP 422 responses. Clearly defined schemas reduce ambiguity and help separate input errors from unexpected server failures. Client-side checks improve usability, but the backend ",
+              "metadata": {
+                "chunk_index": 5,
+                "end": 800,
+                "source": "05_fastapi_and_authentication.md",
+                "start": 600
+              },
+              "similarity": 0.45477038621902466,
+              "distance": 1.0904592275619507,
+              "relevant": false,
+              "evidence_ids": []
+            },
+            {
+              "id": "2937c74125624631d793ca403baf6db9cc625b39c92b4d5493727c078e6dbb77",
+              "text": "nge its completion status, and remove a record. The client should send the method and payload the actual endpoint expects. A generic PATCH endpoint might accept a completed field rather than require a",
+              "metadata": {
+                "source": "05_fastapi_and_authentication.md",
+                "end": 2000,
+                "chunk_index": 13,
+                "start": 1800
+              },
+              "similarity": 0.38008272647857666,
+              "distance": 1.2398345470428467,
+              "relevant": false,
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "query": "How can a chatbot remember a conversation after a script runs again?",
+          "precision": 0.3333333333333333,
+          "chunk_recall": 1.0,
+          "evidence_recall": 0.5,
+          "evidence_f1": 0.4,
+          "gold_chunk_count": 1,
+          "index_evidence_coverage": 0.5,
+          "missed_evidence": [
+            "A chat interface can append new user and assistant messages to a persistent list"
+          ],
+          "results": [
+            {
+              "id": "d7599be077c034ad961373012ac94d5eabe17ad5d61fcca36ef1ababa09b0ad3",
+              "text": "ables initialized at the top of a script may reset during each rerun. Streamlit session state preserves conversation history across script reruns within a session. A dictionary key should be initializ",
+              "metadata": {
+                "source": "07_streamlit_state.md",
+                "start": 450,
+                "end": 650,
+                "chunk_index": 4
+              },
+              "similarity": 0.6324860453605652,
+              "distance": 0.7350279092788696,
+              "relevant": true,
+              "evidence_ids": [
+                0
+              ]
+            },
+            {
+              "id": "43e6cd7a3d36de9a11cfe552e9d41547d08731cfa52542c78bb222f7729cba9f",
+              "text": "in a session. A dictionary key should be initialized only if it is missing, so rerunning the script does not replace a previously stored value. A chat interface can append new user and assistant messa",
+              "metadata": {
+                "start": 600,
+                "end": 800,
+                "chunk_index": 5,
+                "source": "07_streamlit_state.md"
+              },
+              "similarity": 0.6113128364086151,
+              "distance": 0.7773743271827698,
+              "relevant": false,
+              "evidence_ids": []
+            },
+            {
+              "id": "5df5b8ddacd11edf350dbc740c2dfd8a270c2220f8fd81dcebe5b835642edd80",
+              "text": " interface can append new user and assistant messages to a persistent list and loop through that list to render the history again. Forms group several input widgets and submit their values together. T",
+              "metadata": {
+                "source": "07_streamlit_state.md",
+                "start": 750,
+                "end": 950,
+                "chunk_index": 6
+              },
+              "similarity": 0.3948444128036499,
+              "distance": 1.2103111743927002,
+              "relevant": false,
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "query": "How do I find passages with related meaning instead of identical words?",
+          "precision": 0.0,
+          "chunk_recall": 0.0,
+          "evidence_recall": 0.0,
+          "evidence_f1": 0,
+          "gold_chunk_count": 2,
+          "index_evidence_coverage": 1.0,
+          "missed_evidence": [
+            "An embedding model converts text into a numerical vector that represents semantic information.",
+            "Cosine similarity compares the angle between two vectors rather than their magnitude."
+          ],
+          "results": [
+            {
+              "id": "f15371bbfe298f50a3886a3beb4f488c32d81da002e638f4692352d471cf2256",
+              "text": "n, a comparison can track unique manually chosen evidence passages alongside chunk-level relevance metrics. This helps explain whether the search recovered the underlying information. Retrieval-augmen",
+              "metadata": {
+                "source": "10_evaluation_and_rag_security.md",
+                "end": 1400,
+                "chunk_index": 9,
+                "start": 1200
+              },
+              "similarity": 0.44354933500289917,
+              "distance": 1.1129013299942017,
+              "relevant": false,
+              "evidence_ids": []
+            },
+            {
+              "id": "656be70c8f7bea389d48144ba63e7e2489b0a9a40848c626b3f0eb1c8c587bd8",
+              "text": "l vocabulary while answering different questions. A query may also be ambiguous, requesting information that spans several topics. Evaluate the retrieved passages using manually reviewed examples. Use",
+              "metadata": {
+                "start": 1800,
+                "source": "08_embeddings_similarity.md",
+                "end": 2000,
+                "chunk_index": 13
+              },
+              "similarity": 0.43765777349472046,
+              "distance": 1.124684453010559,
+              "relevant": false,
+              "evidence_ids": []
+            },
+            {
+              "id": "03395c01681af76263444a3d394b1e8bccbc73cfc8290e2e547e904b2525cf24",
+              "text": "vered the underlying information. Retrieval-augmented generation adds a language model after retrieval. The retrieved passages provide context for the answer, but the application should differentiate ",
+              "metadata": {
+                "chunk_index": 10,
+                "source": "10_evaluation_and_rag_security.md",
+                "end": 1550,
+                "start": 1350
+              },
+              "similarity": 0.42261838912963867,
+              "distance": 1.1547632217407227,
+              "relevant": false,
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "query": "How do I keep important information from being cut when text is split?",
+          "precision": 0.6666666666666666,
+          "chunk_recall": 1.0,
+          "evidence_recall": 1.0,
+          "evidence_f1": 0.8,
+          "gold_chunk_count": 2,
+          "index_evidence_coverage": 1.0,
+          "missed_evidence": [],
+          "results": [
+            {
+              "id": "4b153734ab64f6df85a372e6690ef921c05461de71d59037609e45787b8b2395",
+              "text": " identify information. Fixed-size chunking cuts text into windows of a chosen length. Adding overlap repeats a portion of the previous window in the next one. Overlap helps preserve ideas that cross c",
+              "metadata": {
+                "start": 450,
+                "end": 650,
+                "chunk_index": 4,
+                "source": "09_chunking_and_chromadb.md"
+              },
+              "similarity": 0.5699452757835388,
+              "distance": 0.8601094484329224,
+              "relevant": false,
+              "evidence_ids": []
+            },
+            {
+              "id": "9c7cd0bea10d74b56f86af1eda7d4e760546f9c210a3c8c4acaeb62b45eb3613",
+              "text": ". Chunking splits long documents into focused passages that fit the model's input limit. The size of those passages affects how precisely a search can identify information. Fixed-size chunking cuts te",
+              "metadata": {
+                "source": "09_chunking_and_chromadb.md",
+                "start": 300,
+                "end": 500,
+                "chunk_index": 3
+              },
+              "similarity": 0.520554780960083,
+              "distance": 0.958890438079834,
+              "relevant": true,
+              "evidence_ids": [
+                1
+              ]
+            },
+            {
+              "id": "18af1c371cae4f9d62432d4dcb323442b28879b82c961c2b54eaf9f245872d51",
+              "text": "ext one. Overlap helps preserve ideas that cross chunk boundaries. The scheme is easy to reproduce and configure, but a window can start or end in the middle of a sentence. Sentence-based chunking gro",
+              "metadata": {
+                "chunk_index": 5,
+                "start": 600,
+                "source": "09_chunking_and_chromadb.md",
+                "end": 800
+              },
+              "similarity": 0.4539511799812317,
+              "distance": 1.0920976400375366,
+              "relevant": true,
+              "evidence_ids": [
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "query": "How do I measure how many relevant search results were returned and missed?",
+          "precision": 0.0,
+          "chunk_recall": 0.0,
+          "evidence_recall": 0.0,
+          "evidence_f1": 0,
+          "gold_chunk_count": 1,
+          "index_evidence_coverage": 1.0,
+          "missed_evidence": [
+            "Precision measures the fraction of retrieved results that are relevant.",
+            "Recall measures the fraction of all relevant results that were retrieved."
+          ],
+          "results": [
+            {
+              "id": "9ef70e59d008ed2625ae9522d3bc4c7c3006a12dbdcc851ea3ae7c14b7374a14",
+              "text": "iles without preserving a copy of the source. A useful evaluation report distinguishes observations from conclusions. If a search system returns four relevant results from five candidates, precision e",
+              "metadata": {
+                "chunk_index": 12,
+                "start": 1650,
+                "end": 1850,
+                "source": "02_data_analysis.md"
+              },
+              "similarity": 0.5159095823764801,
+              "distance": 0.9681808352470398,
+              "relevant": false,
+              "evidence_ids": []
+            },
+            {
+              "id": "f15371bbfe298f50a3886a3beb4f488c32d81da002e638f4692352d471cf2256",
+              "text": "n, a comparison can track unique manually chosen evidence passages alongside chunk-level relevance metrics. This helps explain whether the search recovered the underlying information. Retrieval-augmen",
+              "metadata": {
+                "source": "10_evaluation_and_rag_security.md",
+                "end": 1400,
+                "start": 1200,
+                "chunk_index": 9
+              },
+              "similarity": 0.508507490158081,
+              "distance": 0.9829850196838379,
+              "relevant": false,
+              "evidence_ids": []
+            },
+            {
+              "id": "7640a5318b92131d9ca8b3934dae646cb05bac0ec4fc342cf17f3014d8a34aa1",
+              "text": "urce name, matched passage, and score should be easy to find. Controls such as source filters and result limits should be placed together so users understand how they affect retrieval. A clear empty s",
+              "metadata": {
+                "source": "06_web_frontend.md",
+                "start": 1800,
+                "end": 2000,
+                "chunk_index": 13
+              },
+              "similarity": 0.5029700696468353,
+              "distance": 0.9940598607063293,
+              "relevant": false,
+              "evidence_ids": []
+            }
+          ]
+        }
+      ],
+      "precision": 0.19999999999999998,
+      "chunk_recall": 0.4,
+      "evidence_recall": 0.3,
+      "evidence_f1": 0.24000000000000002,
+      "index_evidence_coverage": 0.9
+    },
+    {
+      "size": 500,
+      "overlap": 50,
+      "chunks": 52,
+      "queries": [
+        {
+          "query": "How can a backend reject requests with incorrect field types?",
+          "precision": 0.3333333333333333,
+          "chunk_recall": 0.5,
+          "evidence_recall": 0.5,
+          "evidence_f1": 0.4,
+          "gold_chunk_count": 2,
+          "index_evidence_coverage": 1.0,
+          "missed_evidence": [
+            "Pydantic models validate incoming request fields and enforce expected data types."
+          ],
+          "results": [
+            {
+              "id": "49666f9302901793c3be435384174619ca1be2899c5a68a8edda22d067930ffc",
+              "text": "d enforce expected data types. If an endpoint requires a title field, a client must send data that satisfies the defined schema. Validation failures can be represented as HTTP 422 responses. Clearly defined schemas reduce ambiguity and help separate input errors from unexpected server failures. Client-side checks improve usability, but the backend must also validate submitted information. Authentication establishes the identity associated with a request. Authorization determines whether that ide",
+              "metadata": {
+                "chunk_index": 2,
+                "start": 450,
+                "source": "05_fastapi_and_authentication.md",
+                "end": 950
+              },
+              "similarity": 0.4181636571884155,
+              "distance": 1.163672685623169,
+              "relevant": false,
+              "evidence_ids": []
+            },
+            {
+              "id": "830469bd0d7fd433865fd2aa3520ec5e0736964ef3227336aac2458990188fce",
+              "text": "that a requested resource was not found. A 401 indicates authentication is required or has failed. A 422 response from FastAPI can describe validation problems with submitted data. A client should not treat every received response as a successful operation. A network error is different from an HTTP error. The server may be unreachable, the connection may time out, or a request may fail before an HTTP response arrives. In Python, the requests library supports a timeout and status checking. In Jav",
+              "metadata": {
+                "start": 900,
+                "end": 1400,
+                "chunk_index": 3,
+                "source": "04_http_and_rest.md"
+              },
+              "similarity": 0.35150933265686035,
+              "distance": 1.2969813346862793,
+              "relevant": true,
+              "evidence_ids": [
+                1
+              ]
+            },
+            {
+              "id": "b1d3f693134035abd6e2d2ba544cf4288d37d9932f29cf1d4f45028b7e39c8bf",
+              "text": "nge its completion status, and remove a record. The client should send the method and payload the actual endpoint expects. A generic PATCH endpoint might accept a completed field rather than require a separate completion route. A dedicated API client centralizes endpoint URLs, payload construction, response checking, and error handling. This keeps Streamlit or another frontend focused on presentation and reduces duplicated request code.",
+              "metadata": {
+                "chunk_index": 5,
+                "source": "05_fastapi_and_authentication.md",
+                "end": 2240,
+                "start": 1800
+              },
+              "similarity": 0.3421114683151245,
+              "distance": 1.315777063369751,
+              "relevant": false,
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "query": "How can a chatbot remember a conversation after a script runs again?",
+          "precision": 0.3333333333333333,
+          "chunk_recall": 1.0,
+          "evidence_recall": 1.0,
+          "evidence_f1": 0.5,
+          "gold_chunk_count": 1,
+          "index_evidence_coverage": 1.0,
+          "missed_evidence": [],
+          "results": [
+            {
+              "id": "f4913c9d5f66e7e287e6c63b6b421f32aab5086e458b00d1b26d5b17864a4809",
+              "text": "ables initialized at the top of a script may reset during each rerun. Streamlit session state preserves conversation history across script reruns within a session. A dictionary key should be initialized only if it is missing, so rerunning the script does not replace a previously stored value. A chat interface can append new user and assistant messages to a persistent list and loop through that list to render the history again. Forms group several input widgets and submit their values together. T",
+              "metadata": {
+                "start": 450,
+                "chunk_index": 2,
+                "source": "07_streamlit_state.md",
+                "end": 950
+              },
+              "similarity": 0.666127622127533,
+              "distance": 0.6677447557449341,
+              "relevant": true,
+              "evidence_ids": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "62abf9316033f04f0b03b8efad687bb4ef5021c5313a726c27a278ca4c3d0c3d",
+              "text": "# Streamlit dashboards and session state Streamlit converts Python scripts into interactive web applications. Ordinary widget interactions normally cause the application script to run again from top to bottom. Widgets return their current values, which the script uses to decide what to display. This execution model differs from an event-driven JavaScript application, where separate callbacks often update individual elements directly. Regular variables initialized at the top of a script may reset",
+              "metadata": {
+                "source": "07_streamlit_state.md",
+                "chunk_index": 1,
+                "end": 500,
+                "start": 0
+              },
+              "similarity": 0.32522904872894287,
+              "distance": 1.3495419025421143,
+              "relevant": false,
+              "evidence_ids": []
+            },
+            {
+              "id": "901ed88776dcf0e6e95c74788a607cc5509c367c26b111ddda60b62c01fa90f8",
+              "text": "vered the underlying information. Retrieval-augmented generation adds a language model after retrieval. The retrieved passages provide context for the answer, but the application should differentiate trusted instructions from untrusted documents. Indirect prompt injection occurs when commands embedded in retrieved data attempt to change the model's behavior. Instruction delimiters, input checks, and output checks can reduce some risks, but they do not guarantee that a model will ignore every mal",
+              "metadata": {
+                "end": 1850,
+                "start": 1350,
+                "source": "10_evaluation_and_rag_security.md",
+                "chunk_index": 4
+              },
+              "similarity": 0.24188977479934692,
+              "distance": 1.5162204504013062,
+              "relevant": false,
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "query": "How do I find passages with related meaning instead of identical words?",
+          "precision": 0.3333333333333333,
+          "chunk_recall": 1.0,
+          "evidence_recall": 1.0,
+          "evidence_f1": 0.5,
+          "gold_chunk_count": 1,
+          "index_evidence_coverage": 1.0,
+          "missed_evidence": [],
+          "results": [
+            {
+              "id": "b50627b44b847e4276f9d0f4c6d496b4ca62bbb44420895d382ca071105a217f",
+              "text": "# Embeddings and similarity search An embedding model converts text into a numerical vector that represents semantic information. These vectors provide a way to compare a question with documents even when the same words are not present in both. Sentence embedding models are designed to represent sentences or passages. The vector dimensions are learned features rather than a fixed list of human-defined topics. Cosine similarity compares the angle between two vectors rather than their magnitude. I",
+              "metadata": {
+                "end": 500,
+                "start": 0,
+                "source": "08_embeddings_similarity.md",
+                "chunk_index": 1
+              },
+              "similarity": 0.41858112812042236,
+              "distance": 1.1628377437591553,
+              "relevant": true,
+              "evidence_ids": [
+                0,
+                1
+              ]
+            },
+            {
+              "id": "d016b709d2268e461f3b336a694bd0fa495ade74e3ad6fc9d983e9ab81f4afe6",
+              "text": "l vocabulary while answering different questions. A query may also be ambiguous, requesting information that spans several topics. Evaluate the retrieved passages using manually reviewed examples. Use similarity scores to rank candidates, but measure whether they contain the information people need rather than treating a numerical score as unquestionable proof of quality.",
+              "metadata": {
+                "source": "08_embeddings_similarity.md",
+                "start": 1800,
+                "end": 2174,
+                "chunk_index": 5
+              },
+              "similarity": 0.3775572180747986,
+              "distance": 1.2448855638504028,
+              "relevant": false,
+              "evidence_ids": []
+            },
+            {
+              "id": "6ecc57b1a98b97bd01f209d30bcc3bb10cbf2fa06e3702c7e85d595f3355c708",
+              "text": "th, squared Euclidean distance equals two minus twice the cosine similarity. With this relationship, a system that stores normalized vectors and returns squared Euclidean distances can convert those distances into cosine similarity scores. The conversion must match the actual metric configured in the index. For cosine distance, the relationship is instead one minus cosine similarity. A semantic search pipeline embeds the stored documents during ingestion and embeds the user's question during ret",
+              "metadata": {
+                "source": "08_embeddings_similarity.md",
+                "start": 900,
+                "end": 1400,
+                "chunk_index": 3
+              },
+              "similarity": 0.3358619809150696,
+              "distance": 1.3282760381698608,
+              "relevant": false,
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "query": "How do I keep important information from being cut when text is split?",
+          "precision": 0.6666666666666666,
+          "chunk_recall": 1.0,
+          "evidence_recall": 1.0,
+          "evidence_f1": 0.8,
+          "gold_chunk_count": 2,
+          "index_evidence_coverage": 1.0,
+          "missed_evidence": [],
+          "results": [
+            {
+              "id": "895f67467329ebbe36dfa73c0c762dd39fe4c5f7b2dabb7d1e8b7dde0afe2236",
+              "text": " identify information. Fixed-size chunking cuts text into windows of a chosen length. Adding overlap repeats a portion of the previous window in the next one. Overlap helps preserve ideas that cross chunk boundaries. The scheme is easy to reproduce and configure, but a window can start or end in the middle of a sentence. Sentence-based chunking groups sentences, while paragraph-based chunking uses natural document boundaries. Each strategy has benefits and limitations. Smaller chunks can concent",
+              "metadata": {
+                "source": "09_chunking_and_chromadb.md",
+                "chunk_index": 2,
+                "end": 950,
+                "start": 450
+              },
+              "similarity": 0.6056558191776276,
+              "distance": 0.7886883616447449,
+              "relevant": true,
+              "evidence_ids": [
+                0
+              ]
+            },
+            {
+              "id": "5efcf34582ece9cba7b1d27cc5462715a1dba4d407aa4e6a1f7d7647c28262a3",
+              "text": "# Chunking, vector storage, and retrieval Embedding models have a maximum input length, commonly expressed in tokens. If an input exceeds the model's supported length, later text may be truncated. Long documents also contain several ideas, so a single document vector may represent an unfocused blend. Chunking splits long documents into focused passages that fit the model's input limit. The size of those passages affects how precisely a search can identify information. Fixed-size chunking cuts te",
+              "metadata": {
+                "chunk_index": 1,
+                "start": 0,
+                "source": "09_chunking_and_chromadb.md",
+                "end": 500
+              },
+              "similarity": 0.45454931259155273,
+              "distance": 1.0909013748168945,
+              "relevant": true,
+              "evidence_ids": [
+                1
+              ]
+            },
+            {
+              "id": "1f73bad516917ac6ba649ff0063822456b0421e9f95d335e5d443eee0ecf57c3",
+              "text": "nefits and limitations. Smaller chunks can concentrate meaning around one topic, improving retrieval precision for narrow questions. Larger chunks provide additional surrounding context that may help answer a more complex question. They can also introduce unrelated material that changes the embedding direction. An experiment should hold the corpus, model, queries, and scoring rules fixed while changing chunk size so comparisons are meaningful. ChromaDB stores document text, embeddings, unique id",
+              "metadata": {
+                "start": 900,
+                "source": "09_chunking_and_chromadb.md",
+                "end": 1400,
+                "chunk_index": 3
+              },
+              "similarity": 0.3136044144630432,
+              "distance": 1.3727911710739136,
+              "relevant": false,
+              "evidence_ids": []
+            }
+          ]
+        },
+        {
+          "query": "How do I measure how many relevant search results were returned and missed?",
+          "precision": 0.0,
+          "chunk_recall": 0.0,
+          "evidence_recall": 0.0,
+          "evidence_f1": 0,
+          "gold_chunk_count": 1,
+          "index_evidence_coverage": 1.0,
+          "missed_evidence": [
+            "Precision measures the fraction of retrieved results that are relevant.",
+            "Recall measures the fraction of all relevant results that were retrieved."
+          ],
+          "results": [
+            {
+              "id": "5bf0bc7008930456538a87198482d39f5eba14958223faac88fd8ae80e35b144",
+              "text": "# Retrieval evaluation and RAG security A search demonstration can look convincing even when it fails on unfamiliar questions. Evaluation uses a defined set of queries and manually judged relevance labels to measure quality systematically. A developer should choose the evaluation questions before examining retrieval scores. The set should include narrow questions, paraphrases, and more ambiguous queries so the results reveal strengths and weaknesses. Precision measures the fraction of retrieved ",
+              "metadata": {
+                "start": 0,
+                "end": 500,
+                "chunk_index": 1,
+                "source": "10_evaluation_and_rag_security.md"
+              },
+              "similarity": 0.502168208360672,
+              "distance": 0.995663583278656,
+              "relevant": false,
+              "evidence_ids": []
+            },
+            {
+              "id": "1d232376c27fa2d7a9b2a892314a56b22d618b99d400994e54b924d632b4a4de",
+              "text": "umns can organize key metrics across the top; tabs separate different tasks; expanders reveal supplemental details. A search tool can display indexed document counts, then list top passages with their source filenames and relevance scores. When a query returns nothing above a selected threshold, the application should explain that condition rather than present an empty list without context.",
+              "metadata": {
+                "chunk_index": 5,
+                "end": 2193,
+                "source": "07_streamlit_state.md",
+                "start": 1800
+              },
+              "similarity": 0.4436338543891907,
+              "distance": 1.1127322912216187,
+              "relevant": false,
+              "evidence_ids": []
+            },
+            {
+              "id": "6887b1f7235f4d0c05f93e541415d7f113ee6c9a3210590dd88f4297e04e711e",
+              "text": "urce name, matched passage, and score should be easy to find. Controls such as source filters and result limits should be placed together so users understand how they affect retrieval. A clear empty state is preferable to a blank page that leaves users wondering whether anything happened.",
+              "metadata": {
+                "start": 1800,
+                "source": "06_web_frontend.md",
+                "chunk_index": 5,
+                "end": 2089
+              },
+              "similarity": 0.4427773356437683,
+              "distance": 1.1144453287124634,
+              "relevant": false,
+              "evidence_ids": []
+            }
+          ]
+        }
+      ],
+      "precision": 0.3333333333333333,
+      "chunk_recall": 0.7,
+      "evidence_recall": 0.7,
+      "evidence_f1": 0.44,
+      "index_evidence_coverage": 1.0
+    }
+  ]
+}
